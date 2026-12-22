@@ -84,5 +84,3 @@ El pipeline devuelve un archivo CSV (`cloud_features.csv`) con las siguientes co
 - `flow_direction`: Rumbo meteorológico de las nubes (grados, 0° = Norte, sentido horario).
 - `confidence`: Confianza o fiabilidad espacial del cálculo del flujo óptico (comparando con correlación frecuencial).
 
----
-Para más detalles técnicos y elecciones de algoritmos, dirígete directamente al archivo [DOCUMENTATION.md](DOCUMENTATION.md).
